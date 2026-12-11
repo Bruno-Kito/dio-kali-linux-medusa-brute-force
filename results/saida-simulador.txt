@@ -1,0 +1,25 @@
+
+FTP (modelo de dicionário) | limite: sem limite
+01 | conta=lab_ana | resultado=FALHA
+02 | conta=lab_ana | resultado=FALHA
+03 | conta=lab_ana | resultado=FALHA
+04 | conta=lab_ana | resultado=SUCESSO
+
+WEB (modelo de formulário sem limitação) | limite: sem limite
+01 | conta=lab_ana | resultado=FALHA
+02 | conta=lab_ana | resultado=FALHA
+03 | conta=lab_ana | resultado=FALHA
+04 | conta=lab_ana | resultado=SUCESSO
+
+WEB (modelo de formulário com limitação) | limite: 3
+01 | conta=lab_ana | resultado=FALHA
+02 | conta=lab_ana | resultado=FALHA
+03 | conta=lab_ana | resultado=FALHA
+04 | conta=lab_ana | resultado=BLOQUEADO
+
+SMB (modelo de password spraying) | limite: 3
+01 | conta=lab_ana | resultado=FALHA
+02 | conta=lab_bruno | resultado=SUCESSO
+03 | conta=lab_carla | resultado=FALHA
+
+Simulação local concluída. Nenhum serviço de rede foi acessado.

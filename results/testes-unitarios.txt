@@ -1,0 +1,8 @@
+test_bloqueio (test_simulador.TesteAutenticacao.test_bloqueio) ... ok
+test_contas_independentes (test_simulador.TesteAutenticacao.test_contas_independentes) ... ok
+test_sucesso_e_falha (test_simulador.TesteAutenticacao.test_sucesso_e_falha) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
